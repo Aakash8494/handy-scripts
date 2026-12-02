@@ -1,1 +1,0 @@
-ffprobe -hide_banner -i "your_lecture_video.mp4"
